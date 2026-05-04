@@ -1,17 +1,31 @@
-# subtracker
+# SubTracker — приложение для учёта цифровых подписок
 
-A new Flutter project.
+Мобильное приложение, которое помогает контролировать расходы на цифровые подписки, избегать нежелательных списаний и оптимизировать ежемесячные платежи.
 
-## Getting Started
+## Возможности
 
-This project is a starting point for a Flutter application.
+- 📋 Просмотр всех активных подписок с указанием названия, стоимости и даты следующего списания
+- ➕ Добавление, редактирование и удаление подписок
+- 🔔 Уведомления о предстоящих списаниях
+- 👤 Профиль пользователя с возможностью смены имени и пароля
+- 📊 Аналитика расходов (в разработке)
 
-A few resources to get you started if this is your first Flutter project:
+## Технологии
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Frontend:** Flutter (Dart)
+- **Backend:** Supabase (PostgreSQL + Auth + API)
+- **Уведомления:** Firebase Cloud Messaging
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Установка и запуск
+
+### Требования
+
+- Flutter SDK 3.41+
+- Dart 3.11+
+
+### Установка
+
+```bash
+git clone https://github.com/ТВОЙ_ЛОГИН/subtracker.git
+cd subtracker
+flutter pub get
